@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Phân loại hoa Iris</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hệ thống phân loại hoa Iris</h1>
+
+    <form method="POST">
+
+        <input type="number"
+               step="0.1"
+               name="sepal_length"
+               placeholder="Sepal Length"
+               required>
+
+        <input type="number"
+               step="0.1"
+               name="sepal_width"
+               placeholder="Sepal Width"
+               required>
+
+        <input type="number"
+               step="0.1"
+               name="petal_length"
+               placeholder="Petal Length"
+               required>
+       <input type="number"
+               step="0.1"
+               name="petal_width"
+               placeholder="Petal Width"
+               required>
+
+        <button type="submit">Dự đoán</button>
+
+    </form>
+
+    {% if result %}
+        <h2>Kết quả: {{ result }}</h2>
+    {% endif %}
+
+    <br>
+
+    <a href="/history">Lịch sử</a>
+    |
+    <a href="/chart">Biểu đồ</a>
+    |
+    <a href="/export">Xuất Excel</a>
+    |
+    <a href="/logout">Đăng xuất</a>
+
+</div>
+</body>
+</html>

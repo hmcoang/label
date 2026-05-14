@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chart</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Biểu đồ thống kê</h1>
+
+    <img src="{{ url_for('static', filename='chart.png') }}"
+         width="500">
+
+    <br><br>
+
+    <a href="/predict">Quay lại</a>
+
+</div>
+
+</body>
+</html>
